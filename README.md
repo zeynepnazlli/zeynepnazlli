@@ -1,23 +1,25 @@
-# Hi, I'm Zeynep Tuğçe Kurt 👋
+# Zeynep Tuğçe Kurt
 
-**Project Manager & Business Analyst who turns ideas into working prototypes with AI tools.**
+Project manager and business analyst based in Ankara. I graduated from Management Information Systems (taught in English) at Ankara Yıldırım Beyazıt University in 2026 with a 3.30 GPA and honors.
 
-- 🎓 Management Information Systems (100% English), Ankara Yıldırım Beyazıt University, 2026 (GPA 3.30, honors)
-- 💼 Project manager, business analyst and test coordinator across 25+ software projects at PATH and Mobven
-- 🤖 Building products hands-on with Claude Code: from requirements and user stories to something people can click
+At PATH and Mobven I worked on more than 25 software projects as a project manager, business analyst and test coordinator: gathering requirements, planning sprints, writing test scenarios and keeping teams aligned. Lately I build my own product ideas with Claude Code, so I can test them with real screens instead of documents.
 
 ## Projects
 
-### 💰 MoneyFAI: AI-powered personal finance app
-Mobile app built with Flutter and Firebase: expense tracking, category analysis, goal setting and GPT-4o powered financial insights. I designed the product and built it with Claude Code. The code is private; a demo is coming soon.
+**MoneyFAI**, personal finance app (Flutter, Firebase, GPT-4o)
 
-### 🎮 Arena: real-time multiplayer party game (product owner)
-Friends join from their own phones with a room code or link and play short 2-4 player mini games. I own the product side: screen flows with acceptance criteria, a dated decision log and prioritisation, while we build the web prototype with Claude Code.
+Track income and expenses, see spending by category, set savings goals and spending limits, and get short AI-generated insights based on your own data. Also has Google sign-in, recurring entries, file import and export, and notifications. The code is private.
 
-▶️ [Play the prototype](https://arena-prototip.web.app) · 🎨 [Design system board](https://arena-prototip.web.app/pano.html)
+![MoneyFAI screens](moneyfai-screens.jpg)
+
+**Arena**, real-time multiplayer party game (product owner)
+
+Friends join from their own phones with a room code or link and play short 2-4 player mini games. I own the product side: screen flows with acceptance criteria, a decision log and priorities. The web prototype is playable here: https://arena-prototip.web.app
 
 ## Tools
-Jira · ClickUp · SQL · REST APIs / Postman · Git & GitHub · Python · Java · C++ · Flutter · Excel · Claude Code
+
+Jira, ClickUp, SQL, Postman, Git, Python, Java, C++, Flutter, Excel, Claude Code
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/zeynep-tugce-kurt/)
+
+LinkedIn: https://www.linkedin.com/in/zeynep-tugce-kurt/
