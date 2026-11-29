@@ -6,9 +6,9 @@ At PATH and Mobven I worked on more than 25 software projects as a project manag
 
 ## Projects
 
-**MoneyFAI**, personal finance app (Flutter, Firebase, GPT-4o)
+**MoneyFAI**, personal finance app (Flutter, Firebase, Claude Code)
 
-Track income and expenses, see spending by category, set savings goals and spending limits, and get short AI-generated insights based on your own data. Also has Google sign-in, recurring entries, file import and export, and notifications. The code is private.
+Track income and expenses, see spending by category, set savings goals and spending limits, and get short personalized insights based on your own data. The first version generated insights with GPT-4o; once the idea was validated, I replaced it with our own rule-based insight engine so the app could run at zero cost. Also has Google sign-in, recurring entries, file import and export, and notifications. The code is private.
 
 ![MoneyFAI screens](moneyfai-screens.jpg)
 
