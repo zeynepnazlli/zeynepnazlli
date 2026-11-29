@@ -14,7 +14,10 @@ Track income and expenses, see spending by category, set savings goals and spend
 
 **Arena**, real-time multiplayer party game (product owner)
 
-Friends join from their own phones with a room code or link and play short 2-4 player mini games. I own the product side: screen flows with acceptance criteria, a decision log and priorities. The web prototype is playable here: https://arena-prototip.web.app
+Friends join from their own phones with a room code or link and play short 2-4 player mini games. I own the product side: screen flows with acceptance criteria, a decision log and priorities.
+
+Live prototype: [arena-prototip.web.app](https://arena-prototip.web.app/) (open it on two phones and play together)  
+Design board: [arena-prototip.web.app/pano.html](https://arena-prototip.web.app/pano.html)
 
 ## Tools
 
